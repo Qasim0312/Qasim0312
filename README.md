@@ -181,7 +181,7 @@ Pakistan-focused carpooling platform scaffolded on JHipster v8.11.0.
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&color=timeGradient&height=25&section=header&width=100%" width="100%"/>
 
-## 🐍 Contribution Snake
+<!-- ## 🐍 Contribution Snake
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" alt="snake animation" />
@@ -189,7 +189,7 @@ Pakistan-focused carpooling platform scaffolded on JHipster v8.11.0.
 
 > ⚙️ **Setup required** — this animates your real contribution graph. See the "Snake animation setup" note below the GitHub Stats section.
 
-<br/>
+<br/> -->
 
 <!-- ## 📈 GitHub Stats
 
