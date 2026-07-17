@@ -171,7 +171,7 @@ Pakistan-focused carpooling platform scaffolded on JHipster v8.11.0.
 
 <br/>
 
-## 📈 GitHub Stats
+<!-- ## 📈 GitHub Stats
 
 <div align="center">
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
@@ -180,7 +180,7 @@ Pakistan-focused carpooling platform scaffolded on JHipster v8.11.0.
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 </div>
 
-<br/>
+<br/> -->
 
 <div align="center">
 
