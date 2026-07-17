@@ -10,6 +10,8 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2C5364&center=true&vCenter=true&width=650&lines=Spring+Boot+%7C+Angular+%7C+Android;Building+scalable+enterprise+systems;Turning+FBR+compliance+APIs+into+working+products;Currently+shipping+JHipster-based+platforms" alt="Typing SVG" />
 
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=2C5364&style=for-the-badge" />
+
 </div>
 
 <br/>
@@ -34,6 +36,8 @@ mindset: "Ship things that actually work in production."
 ```
 
 <br clear="right"/>
+
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=timeGradient&height=25&section=header&width=100%" width="100%"/>
 
 ## 🛠️ Tech Stack
 
@@ -95,6 +99,8 @@ mindset: "Ship things that actually work in production."
 
 <br/>
 
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=timeGradient&height=25&section=header&width=100%" width="100%"/>
+
 ## 💼 Experience
 
 <table>
@@ -115,6 +121,8 @@ Kotlin/Java apps with MVVM & Jetpack Compose · Firebase auth, notifications & r
 </table>
 
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=timeGradient&height=25&section=header&width=100%" width="100%"/>
 
 ## 🚀 Featured Projects
 
@@ -168,6 +176,18 @@ Pakistan-focused carpooling platform scaffolded on JHipster v8.11.0.
 </td>
 </tr>
 </table>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=timeGradient&height=25&section=header&width=100%" width="100%"/>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" alt="snake animation" />
+</div>
+
+> ⚙️ **Setup required** — this animates your real contribution graph. See the "Snake animation setup" note below the GitHub Stats section.
 
 <br/>
 
