@@ -37,25 +37,56 @@ mindset: "Ship things that actually work in production."
 
 ## 🛠️ Tech Stack
 
-<div align="center">
+<table>
+<tr><th align="left" width="160">Category</th><th align="left">Technologies</th></tr>
 
-**Languages & Core**
-<br/>
-<img src="https://skillicons.dev/icons?i=java,kotlin,ts,js,html,css" />
+<tr>
+<td><b>Languages</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=java" height="42"/> Java &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=kotlin" height="42"/> Kotlin &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=ts" height="42"/> TypeScript &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=js" height="42"/> JavaScript &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=html" height="42"/> HTML5 &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=css" height="42"/> CSS3
+</td>
+</tr>
 
-**Backend**
-<br/>
-<img src="https://skillicons.dev/icons?i=spring,hibernate,postgres,mysql,redis" />
+<tr>
+<td><b>Backend</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=spring" height="42"/> Spring Boot &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=hibernate" height="42"/> Hibernate &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=postgres" height="42"/> PostgreSQL &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=mysql" height="42"/> MySQL &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=redis" height="42"/> Redis &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=kafka" height="42"/> Kafka &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=rabbitmq" height="42"/> RabbitMQ
+</td>
+</tr>
 
-**Frontend & Mobile**
-<br/>
-<img src="https://skillicons.dev/icons?i=angular,bootstrap,androidstudio,firebase" />
+<tr>
+<td><b>Frontend & Mobile</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=angular" height="42"/> Angular &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=bootstrap" height="42"/> Bootstrap &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=androidstudio" height="42"/> Android Studio &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=firebase" height="42"/> Firebase
+</td>
+</tr>
 
-**Cloud & DevOps**
-<br/>
-<img src="https://skillicons.dev/icons?i=aws,docker,jenkins,git,postman,githubactions" />
+<tr>
+<td><b>Cloud & DevOps</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=aws" height="42"/> AWS &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=docker" height="42"/> Docker &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=jenkins" height="42"/> Jenkins &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=git" height="42"/> Git &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=postman" height="42"/> Postman
+</td>
+</tr>
 
-</div>
+</table>
 
 <br/>
 
@@ -88,7 +119,7 @@ Kotlin/Java apps with MVVM & Jetpack Compose · Firebase auth, notifications & r
 
 ### 🏢 ERP System
 Enterprise ERP for HR, recruitment & operations — shared REST APIs across web and Android, with role-based access control.
-<br/>`Spring Boot` `Angular` `Kotlin` `PostgreSQL`
+<br/>`Spring Boot` `Angular` `Kotlin` `PostgreSQL` `Android` `Kotlin` `Compose`
 
 </td>
 <td width="50%" valign="top">
@@ -104,14 +135,14 @@ Government FBR API integration for tax-compliant digital invoicing with automate
 
 ### 🎓 Education Management System
 Student enrollment, attendance & grading with real-time sync between mobile and web platforms.
-<br/>`Spring Boot` `Angular` `Kotlin` `Firebase`
+<br/>`Spring Boot` `Angular` `Kotlin` `Firebase` `Android` `Kotlin` `Compose`
 
 </td>
 <td width="50%" valign="top">
 
 ### 📊 Ledger Match Financial System
 Accounting platform for financial tracking, secure transaction management, and role-based reporting.
-<br/>`Spring Boot` `Angular` `PostgreSQL`
+<br/>`Spring Boot` `Angular` `PostgreSQL` `Android` `Kotlin` `Compose`
 
 </td>
 </tr>
@@ -127,24 +158,24 @@ QR-based WhatsApp automation bot with broadcast messaging and external API callb
 
 ### 🚗 vcarpool *(in progress)*
 Pakistan-focused carpooling platform scaffolded on JHipster v8.11.0.
-<br/>`Spring Boot` `Angular` `PostgreSQL` `JHipster`
+<br/>`Spring Boot` `PostgreSQL` `JHipster` `Android` `Kotlin` `Compose`
 
 </td>
 </tr>
 </table>
 
-<br/>
-<!-- 
+<!-- <br/>
+
 ## 📈 GitHub Stats
 
-<!-- <div align="center">
+<div align="center">
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" />
 <br/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 </div> -->
 
-<!-- <br/> -->
+<br/>
 
 <div align="center">
 
