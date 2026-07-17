@@ -37,52 +37,56 @@ mindset: "Ship things that actually work in production."
 
 ## 🛠️ Tech Stack
 
-<table>
-<tr><th align="left" width="160">Category</th><th align="left">Technologies</th></tr>
-
+<table width="100%">
 <tr>
-<td><b>Languages</b></td>
+<td width="150" valign="top"><b>Languages</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=java" height="42"/> Java &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=kotlin" height="42"/> Kotlin &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=ts" height="42"/> TypeScript &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=js" height="42"/> JavaScript &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=html" height="42"/> HTML5 &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=css" height="42"/> CSS3
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </td>
 </tr>
 
+<tr><td colspan="2"><br/></td></tr>
+
 <tr>
-<td><b>Backend</b></td>
+<td width="150" valign="top"><b>Backend</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=spring" height="42"/> Spring Boot &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=hibernate" height="42"/> Hibernate &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=postgres" height="42"/> PostgreSQL &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=mysql" height="42"/> MySQL &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=redis" height="42"/> Redis &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=kafka" height="42"/> Kafka &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=rabbitmq" height="42"/> RabbitMQ
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/Kafka-000000?style=for-the-badge&logo=apachekafka&logoColor=white" />
+<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" />
 </td>
 </tr>
 
+<tr><td colspan="2"><br/></td></tr>
+
 <tr>
-<td><b>Frontend & Mobile</b></td>
+<td width="150" valign="top"><b>Frontend & Mobile</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=angular" height="42"/> Angular &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=bootstrap" height="42"/> Bootstrap &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=androidstudio" height="42"/> Android Studio &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=firebase" height="42"/> Firebase
+<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" />
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
 </td>
 </tr>
 
+<tr><td colspan="2"><br/></td></tr>
+
 <tr>
-<td><b>Cloud & DevOps</b></td>
+<td width="150" valign="top"><b>Cloud & DevOps</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=aws" height="42"/> AWS &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=docker" height="42"/> Docker &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=jenkins" height="42"/> Jenkins &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=git" height="42"/> Git &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=postman" height="42"/> Postman
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
 </td>
 </tr>
 
@@ -119,7 +123,7 @@ Kotlin/Java apps with MVVM & Jetpack Compose · Firebase auth, notifications & r
 
 ### 🏢 ERP System
 Enterprise ERP for HR, recruitment & operations — shared REST APIs across web and Android, with role-based access control.
-<br/>`Spring Boot` `Angular` `Kotlin` `PostgreSQL` `Android` `Kotlin` `Compose`
+<br/>`Spring Boot` `Angular` `Kotlin` `PostgreSQL`
 
 </td>
 <td width="50%" valign="top">
@@ -135,14 +139,14 @@ Government FBR API integration for tax-compliant digital invoicing with automate
 
 ### 🎓 Education Management System
 Student enrollment, attendance & grading with real-time sync between mobile and web platforms.
-<br/>`Spring Boot` `Angular` `Kotlin` `Firebase` `Android` `Kotlin` `Compose`
+<br/>`Spring Boot` `Angular` `Kotlin` `Firebase`
 
 </td>
 <td width="50%" valign="top">
 
 ### 📊 Ledger Match Financial System
 Accounting platform for financial tracking, secure transaction management, and role-based reporting.
-<br/>`Spring Boot` `Angular` `PostgreSQL` `Android` `Kotlin` `Compose`
+<br/>`Spring Boot` `Angular` `PostgreSQL`
 
 </td>
 </tr>
@@ -158,13 +162,13 @@ QR-based WhatsApp automation bot with broadcast messaging and external API callb
 
 ### 🚗 vcarpool *(in progress)*
 Pakistan-focused carpooling platform scaffolded on JHipster v8.11.0.
-<br/>`Spring Boot` `PostgreSQL` `JHipster` `Android` `Kotlin` `Compose`
+<br/>`Spring Boot` `Angular` `PostgreSQL` `JHipster`
 
 </td>
 </tr>
 </table>
 
-<!-- <br/>
+<br/>
 
 ## 📈 GitHub Stats
 
@@ -173,7 +177,7 @@ Pakistan-focused carpooling platform scaffolded on JHipster v8.11.0.
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" />
 <br/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</div> -->
+</div>
 
 <br/>
 
