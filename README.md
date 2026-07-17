@@ -30,7 +30,6 @@ focus:
 current_projects:
   - Invoice Management System with FBR tax integration
   - vcarpool — Pakistan-focused carpooling platform
-  - GharFix (گھر فکس) — home services marketplace
 mindset: "Ship things that actually work in production."
 ```
 
